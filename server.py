@@ -12,7 +12,7 @@ app.secret_key = os.environ.get('FLASK_SECRET_KEY', 'dev-secret-key-change-in-pr
 stripe.api_key = os.environ.get('STRIPE_SECRET_KEY')
 PUBLISHABLE_KEY = os.environ.get('STRIPE_PUBLISHABLE_KEY')
 
-PRINTER_IP = os.environ.get('PRINTER_IP', '192.168.1.100')
+PRINTER_IP = os.environ.get('PRINTER_IP', 'USE YOUR PRINTER'S IP ADDRESS')
 PRINTER_PORT = 9100
 
 def print_receipt(cart, total, order_id, customer_name, payment_method):
